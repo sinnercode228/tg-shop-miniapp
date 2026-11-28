@@ -141,4 +141,4 @@ Checks, the same as in [CI](.github/workflows/ci.yml) (Python 3.12 and 3.14, Nod
 
 ---
 
-Built by Грешный Котик (sinnercode). I take freelance work like this: Telegram [@sinnercode](https://t.me/sinnercode). License: [MIT](LICENSE).
+Built by sinnercode. Open to full-time and contract roles: Telegram [@sinnercode](https://t.me/sinnercode). License: [MIT](LICENSE).

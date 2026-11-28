@@ -142,4 +142,4 @@ Docker: `cp bot/.env.example bot/.env`, вписать `BOT_TOKEN` и `STARS_SEC
 
 ---
 
-Автор — Грешный Котик (sinnercode), беру заказы на похожие задачи: Telegram [@sinnercode](https://t.me/sinnercode). Лицензия [MIT](LICENSE).
+Автор — sinnercode. Ищу работу в штате или на контракте: Telegram [@sinnercode](https://t.me/sinnercode). Лицензия [MIT](LICENSE).
